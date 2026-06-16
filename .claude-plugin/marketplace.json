@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Official Adobe Experience Manager Forms Skills for AI Agents",
-    "version": "0.0.1"
+    "version": "0.1.0"
   },
   "plugins": [
     {

@@ -1,5 +1,5 @@
 {
-  "name": "@anthropic-ai/skills",
+  "name": "@adobe/aemforms-skills",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -19,7 +19,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/adobe/skills.git"
+    "url": "https://github.com/adobe-rnd/forms-skills.git"
   },
   "license": "Apache-2.0"
 }

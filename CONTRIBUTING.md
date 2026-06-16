@@ -35,12 +35,12 @@ Follow the format described in the [Agent Skills specification](https://agentski
 
 ### Skill Architecture
 
-For skill trees with 5+ skills — especially those with routing, orchestration, or phased workflows — follow the architectural patterns in the [Skill Architecture Guide](docs/skill-architecture/README.md). It provides templates for:
+For skill trees with 5+ skills — especially those with routing, orchestration, or phased workflows — follow the architectural patterns in the [Skill Architecture Guide](docs/architecture/README.md). It provides templates for:
 
-- **[Skill Router](docs/skill-architecture/skill-router-template.md)** — SKILL.md files that dispatch to sub-skills
-- **[Directory Structure](docs/skill-architecture/directory-structure.md)** — standard layout for flat, grouped, and deep skill trees
-- **[Routing Table](docs/skill-architecture/routing-table-template.md)** — offloaded routing logic for complex routers
-- **[Guidelines](docs/skill-architecture/guidelines-template.md)** — cross-cutting constraints shared across multiple skills
+- **[Skill Router](docs/architecture/skill-router-template.md)** — SKILL.md files that dispatch to sub-skills
+- **[Directory Structure](docs/architecture/directory-structure.md)** — standard layout for flat, grouped, and deep skill trees
+- **[Routing Table](docs/architecture/routing-table-template.md)** — offloaded routing logic for complex routers
+- **[Guidelines](docs/architecture/guidelines-template.md)** — cross-cutting constraints shared across multiple skills
 
 These patterns extend the agentskills.io spec with conventions for keeping routers lean (< 100 lines), offloading heavy content to `assets/`, and organizing skills into registries and domains.
 
